@@ -6,7 +6,7 @@
 
 ### Hola, soy Sebastián 👋
 
-Auditor de sistemas de información TI en Colombia, con formación en Ingeniería de Sistemas en la Universidad de Antioquia. Trabajo en interventoría tecnológica, revisión de evidencias y análisis de datos, y escribo el código que convierte esas revisiones manuales en procesos repetibles y verificables.
+Ingeniro de Sistemas en Colombia, con formación en Ingeniería de Sistemas en la Universidad de Antioquia. Trabajo en interventoría tecnológica, revisión de evidencias y análisis de datos, y escribo el código que convierte esas revisiones manuales en procesos repetibles y verificables.
 
 - 🔎 **Auditoría e interventoría TI:** matrices de cumplimiento, trazabilidad documental y evaluación de plataformas virtuales.
 - ⚙️ **Automatización:** flujos de revisión con Python, Playwright, Excel y VBA.
